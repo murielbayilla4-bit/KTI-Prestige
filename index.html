@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KTI Prestige | Chaussures, montres et Sac de luxe </title>
+  <meta name="description" content="KTI Prestige, la référence des articles de prestige  : chaussures de luxe, montres et ceintures premium. Commande rapide sur WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <a href="#accueil" class="logo">KTI Prestige</a>
+    <nav class="nav" id="nav">
+      <a href="#accueil">Accueil</a>
+      <a href="#collection">Collection</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-gold header-cta" id="waTop" href="#">WhatsApp</a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-bg" id="heroBg"></div>
+      <div class="hero-content">
+        <h1>
+          <span class="line"><span>La référence des</span></span>
+          <span class="line"><span>articles de prestige</span></span>
+        </h1>
+        <p class="hero-text">Chaussures de luxe, montres et ceintures premium, sélectionnées pour votre style. Présente à travers l’Afrique.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#collection">Voir la collection</a>
+          <a class="btn btn-ghost" id="waHero" href="#">Commander sur WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+    <section class="section" id="categories">
+      <h2>Choisissez votre univers</h2>
+      <p class="sub">Quatre catégories, une seule exigence : la qualité.</p>
+            <select id="menuUnivers" class="menu-univers"><option value="">Choisissez votre univers</option></select>
+            <input type="text" id="rechercheMarque" class="menu-univers" list="listeMarques" placeholder="Ou recherchez une marque (ex: Rolex, Berluti...)">
+<datalist id="listeMarques"></datalist>
+      <div class="cats" id="cats"></div>
+    </section>
+
+    <section class="section section-alt" id="collection">
+      <h2>La collection</h2>
+      <p class="sub">Un article vous plaît ? Commandez-le en un message sur WhatsApp.</p>
+      <div class="filters" id="filters"></div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section class="cta" id="contact">
+      <h2>Une question ? Une commande ?</h2>
+      <p>Écrivez-nous sur WhatsApp, nous répondons rapidement.</p>
+      <a class="btn btn-gold" id="waCta" href="#">Discuter sur WhatsApp</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 KTI Prestige, Livraison partout dans toute l'Afrique. +237 654 173 511</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
